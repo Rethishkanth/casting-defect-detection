@@ -1,0 +1,86 @@
+{
+  "sample_size": 200,
+  "split": "validation",
+  "results": {
+    "original": {
+      "confusion_matrix": [
+        [
+          100,
+          0
+        ],
+        [
+          1,
+          99
+        ]
+      ],
+      "tn": 100,
+      "fp": 0,
+      "fn": 1,
+      "tp": 99,
+      "recall": 0.99,
+      "precision": 1.0,
+      "specificity": 1.0,
+      "accuracy": 0.995
+    },
+    "blur": {
+      "confusion_matrix": [
+        [
+          100,
+          0
+        ],
+        [
+          7,
+          93
+        ]
+      ],
+      "tn": 100,
+      "fp": 0,
+      "fn": 7,
+      "tp": 93,
+      "recall": 0.93,
+      "precision": 1.0,
+      "specificity": 1.0,
+      "accuracy": 0.965
+    },
+    "low_light": {
+      "confusion_matrix": [
+        [
+          100,
+          0
+        ],
+        [
+          31,
+          69
+        ]
+      ],
+      "tn": 100,
+      "fp": 0,
+      "fn": 31,
+      "tp": 69,
+      "recall": 0.69,
+      "precision": 1.0,
+      "specificity": 1.0,
+      "accuracy": 0.845
+    },
+    "rotation": {
+      "confusion_matrix": [
+        [
+          96,
+          4
+        ],
+        [
+          5,
+          95
+        ]
+      ],
+      "tn": 96,
+      "fp": 4,
+      "fn": 5,
+      "tp": 95,
+      "recall": 0.95,
+      "precision": 0.9595959595959596,
+      "specificity": 0.96,
+      "accuracy": 0.955
+    }
+  }
+}

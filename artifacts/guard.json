@@ -1,0 +1,8 @@
+{
+  "distance_limit": 0.0647120326757431,
+  "color_limit": 0.002,
+  "anchor_count": 512,
+  "validation_count": 400,
+  "validation_flag_rate": 0.01,
+  "model_sha256": "b2522bead26c913b5ca36a375be2dd2269e199f89d3bde71d1fbda12227ec847"
+}

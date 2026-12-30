@@ -1,0 +1,17 @@
+{
+  "input": 6633,
+  "unique": 6633,
+  "exact_duplicates_removed": 0,
+  "classes": {
+    "0": 2875,
+    "1": 3758
+  },
+  "split_sizes": {
+    "train": 5306,
+    "validation": 1327
+  },
+  "near_duplicates": {
+    "sample_size": 1500,
+    "candidate_pairs": 937
+  }
+}
